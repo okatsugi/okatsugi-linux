@@ -1,0 +1,12 @@
+*.iso
+*.iso.part*
+*.log
+*.deb
+source-*/
+github-*/
+
+okatsugi-linux.zip
+okatsugi-linux-*.iso.sha256
+okatsugi-linux-*.bootmenu.txt
+okatsugi-linux-*.brand-report.txt
+okatsugi-linux-*.packages.txt
