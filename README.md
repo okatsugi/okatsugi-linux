@@ -1,29 +1,34 @@
 # Okatsugi Linux
 
-Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台にした（Debian-based）、日本語入力と創作・オフィス・開発・コンテナ用途に配慮したデスクトップ Linux です。USB メモリから起動でき、同梱アプリはネットワークがなくても起動できる構成です。
+**Okatsugi Linux（オカツギ・リナックス）**は、Debian 13 を土台にした（Debian-based）、日本語入力と創作・オフィス・開発・コンテナ用途に配慮したデスクトップ Linux です。USB メモリから起動でき、同梱アプリはネットワークがなくても起動できる構成です。
 
-- 分割された ISOイメージ を Windows で同一フォルダにダウンロードして `join-windows.bat` で一つの ISOイメージ に結合します。
-- VirtualBox での ISOイメージ による起動と、Rufus で書き込んだ USB メモリによる実機での起動を確認しました。
+<p align="center">
 
-## ダウンロード
-以下の４ファイルをWindows で同一フォルダにダウンロードして、bat ファイルを実行してください。
+  <img src="./screenshot1.png" width="48%" alt="画面1" />
 
-Windows 用
-- [結合用バッチファイル（join-windows.bat）](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/join-windows.bat)
 
-Linux ISO イメージ
-- [ISO 分割ファイル 1（part00）](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.part00)
-- [ISO 分割ファイル 2（part01）](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.part01)
+  <img src="./screenshot1.png" width="48%" alt="デスクトップと創作アプリの画面" />
+  <img src="./screenshot2.png" width="48%" alt="メニューとオフィスアプリの画面" />
+</p>
 
-チェックサム
-- [SHA256 チェックサムファイル](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.sha256)
+## 🚀 クイックダウンロード（Windows 用）
 
-※ 最新版のすべてのファイル [最新版](https://github.com/okatsugi/okatsugi-linux/releases/latest)
+以下の **4ファイル** を Windows の**同じフォルダ**にダウンロードし、`join-windows.bat` をダブルクリックして 1 つの ISO イメージに結合します。
+
+| ファイル種別 | ダウンロードリンク | 備考 |
+| :--- | :--- | :--- |
+| **結合用バッチ** | [join-windows.bat](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/join-windows.bat)| 最初に実行して ISO を結合します |
+| **ISO 分割 1** | [okatsugi-linux-20261210-amd64.iso.part00](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.part00)| 分割ファイル本体 |
+| **ISO 分割 2** | [okatsugi-linux-20261210-amd64.iso.part01](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.part01) | 分割ファイル本体 |
+| **チェックサム** | [okatsugi-linux-20261210-amd64.iso.sha256](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.sha256) | 結合時の破損確認用 |
+
+> **📦 その他のバージョン・最新リリース:** [Releases ページ（最新版）](https://github.com/okatsugi/okatsugi-linux/releases/latest)
+> **🛠 自分でビルドする場合:** Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
 
 ---
 
-- また、このリポジトリには、一部拡張された ISOイメージ を Windows の WSL2 上で作る[スクリプト](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)もあります。
-> - そのスクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
+- 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
+- VirtualBox での ISOイメージ による起動（※ディスプレイの設定で解像度を調整）と、Rufus で書き込んだ USB メモリによる実機での起動を確認しております。
 
 ## ⚠ ご利用は自己責任でお願いします
 
