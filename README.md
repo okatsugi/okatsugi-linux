@@ -1,6 +1,6 @@
 # Okatsugi Linux
 
-**Okatsugi Linux（オカツギ・リナックス）**は、Debian 13 を土台にした（Debian-based）、日本語入力と創作・オフィス・開発・コンテナ用途に配慮したデスクトップ Linux です。USB メモリから起動でき、同梱アプリはネットワークがなくても起動できる構成です。
+Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台にした（Debian-based）、日本語入力と創作・オフィス・開発・コンテナ用途に配慮したデスクトップ Linux です。USB メモリから起動でき、同梱アプリはネットワークがなくても起動できる構成です。
 
 <p align="center">
   <img src="./screenshot1.png" width="48%" alt="デスクトップと創作アプリの画面" />
