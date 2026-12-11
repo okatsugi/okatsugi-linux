@@ -7,7 +7,8 @@ Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台に�
   <img src="./screenshot2.png" width="48%" alt="メニューとオフィスアプリの画面" />
 </p>
 
-- VirtualBox での ISOイメージ による起動（※ディスプレイの設定で解像度を調整）と、Rufus で書き込んだ USB メモリによる実機での起動を確認しております。
+- VirtualBox での ISOイメージ による起動と、Rufus で書き込んだ USB メモリによる実機での起動を確認しております。
+> （VirtualBox での ISOイメージ による起動時は「ディスプレイの設定」で解像度を調整すると快適になります）
 
 ## 🚀 クイックダウンロード（Windows 用）
 
