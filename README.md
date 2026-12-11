@@ -13,6 +13,7 @@ VirtualBox での ISO イメージによる起動と、Rufus で書き込んだ 
 
 - [クイックダウンロード（Windows 用）](#クイックダウンロードwindows-用)
 - [ISO イメージのビルド](#iso-イメージのビルド)
+- [ストレージへのインストール](#ストレージへのインストール)
 - [ご利用上の注意](#ご利用上の注意)
 - [主な内容](#主な内容)
 - [起動する](#起動する)
@@ -38,13 +39,15 @@ VirtualBox での ISO イメージによる起動と、Rufus で書き込んだ 
 
 その他のバージョンや最新リリースは、[Releases ページ](https://github.com/okatsugi/okatsugi-linux/releases/latest)から確認できます。
 
-Live 起動中に実行すると、ストレージにインストールできるスクリプト（[okatsugi-install.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/okatsugi-install.sh)）も用意しています。
-
 ## ISO イメージのビルド
 
 Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
 
 > 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi など）、VSCodium の表示言語パックの追加などを行います。
+
+## ストレージへのインストール
+
+Live 起動中に実行すると、ストレージにインストールできるスクリプト（[okatsugi-install.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/okatsugi-install.sh)）も用意しています。
 
 ## ご利用上の注意
 
