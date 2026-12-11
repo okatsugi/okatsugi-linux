@@ -24,7 +24,11 @@ Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台に�
 
 ---
 
-> **🛠 自分でビルドする場合:** Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
+> 気に入ったら、Live 起動内で実行するとストレージにインストール可能なスクリプト（[okatsugi-install.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/okatsugi-install.sh)）も用意しています。
+
+---
+
+> **🛠 自分で ISO イメージをビルドする場合:** Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
 
 - 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
 
