@@ -7,7 +7,8 @@ Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台に�
   <img src="./screenshot2.png" width="48%" alt="メニューとオフィスアプリの画面" />
 </p>
 
-- VirtualBox での ISOイメージ による起動と、Rufus で書き込んだ USB メモリによる実機での起動を確認しております。（VirtualBox での ISOイメージ による起動時は「ディスプレイの設定」で解像度を調整すると快適になります）
+- VirtualBox での ISOイメージ による起動と、Rufus で書き込んだ USB メモリによる実機での起動を確認しております。
+> - （VirtualBox での ISOイメージ による起動時は「ディスプレイの設定」で解像度を調整すると快適になります）
 
 ## 🚀 クイックダウンロード（Windows 用）
 
@@ -30,7 +31,7 @@ Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台に�
 
 > **🛠 自分で ISO イメージをビルドする場合:** Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
 
-- 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
+> - 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
 
 ## ⚠ ご利用は自己責任でお願いします
 
