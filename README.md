@@ -8,7 +8,7 @@ Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台に�
 </p>
 
 - VirtualBox での ISOイメージ による起動と、Rufus で書き込んだ USB メモリによる実機での起動を確認しております。
-> - （VirtualBox での ISOイメージ による起動時は「ディスプレイの設定」で解像度を調整すると快適になります）
+>（VirtualBox での ISOイメージ による起動時は「ディスプレイの設定」で解像度を調整すると快適になります）
 
 ## 🚀 クイックダウンロード（Windows 用）
 
@@ -21,17 +21,16 @@ Okatsugi Linux（オカツギ・リナックス）は、Debian 13 を土台に�
 | **ISO 分割 2** | [okatsugi-linux-20261210-amd64.iso.part01](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.part01) | 分割ファイル本体 |
 | **チェックサム** | [okatsugi-linux-20261210-amd64.iso.sha256](https://github.com/okatsugi/okatsugi-linux/releases/download/v20261210/okatsugi-linux-20261210-amd64.iso.sha256) | 結合時の破損確認用 |
 
-> **📦 その他のバージョン・最新リリース:** [Releases ページ（最新版）](https://github.com/okatsugi/okatsugi-linux/releases/latest)
+- **📦 その他のバージョン・最新リリース:** [Releases ページ（最新版）](https://github.com/okatsugi/okatsugi-linux/releases/latest)
 
 ---
 
-> 気に入ったら、Live 起動内で実行するとストレージにインストール可能なスクリプト（[okatsugi-install.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/okatsugi-install.sh)）も用意しています。
+- 気に入ったら、Live 起動内で実行するとストレージにインストール可能なスクリプト（[okatsugi-install.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/okatsugi-install.sh)）も用意しています。
 
 ---
 
-> **🛠 自分で ISO イメージをビルドする場合:** Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
-
-> - 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
+- **🛠 自分で ISO イメージをビルドする場合:** Windows の WSL2 上で実行できる拡張用スクリプト（[build-okatsugi.sh](https://github.com/okatsugi/okatsugi-linux/blob/main/build-okatsugi.sh)）も用意しています。
+> 拡張用スクリプトでは、ディスクへのインストーラー（Calamares）、非フリーのファームウェア（Wi-Fi等）、VSCodium の表示言語パックの追加等を行っています。
 
 ## ⚠ ご利用は自己責任でお願いします
 
